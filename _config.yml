@@ -33,6 +33,7 @@ highlighter: rouge
 
 header_pages:
   - about.md
+  - consulting.md
 
 plugins:
   - jekyll-feed

@@ -11,4 +11,9 @@ export const PAGES: PagesConfig = {
         subtitle: "Lectures, salons, and public storytelling.",
         isActive: true,
     },
+    research: {
+        title: "Historical research",
+        subtitle: "Delving into the past to answer your curious questions",
+        isActive: true,
+    },
 };
